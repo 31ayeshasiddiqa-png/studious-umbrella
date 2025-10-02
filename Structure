@@ -1,0 +1,4 @@
+mkdir backend sample_data
+touch backend/main.py backend/keyword_extractor.py backend/resume_parser.py
+touch sample_data/sample_jd.txt sample_data/sample_resume.docx
+touch requirements.txt README.md
